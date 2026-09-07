@@ -49,7 +49,7 @@ def main():
     total_attempts = 0
 
     target_x, target_y = 400, 200
-    target_size = 80
+    target_size = 100
 
     combo = ["JAB", "HOOK", "UPPERCUT"]
     combo_index = 0
